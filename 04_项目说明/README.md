@@ -68,6 +68,7 @@
 
 ```text
 fraud_project/
+├─ README.md                           # GitHub 首页项目说明
 ├─ 00_原始数据/
 │  └─ train_sample.csv                 # TalkingData 公开真实预览样本（100,000 行）
 ├─ 01_代码/
